@@ -19,6 +19,8 @@ Two things to know before changing a file:
 - **Links are written in full.** The same text appears in other repositories, where a relative link would lead nowhere.
 - **Issue forms are replaced as a set.** A repository with any issue form of its own shows none of the forms from here.
 
+[`openwiki/`](openwiki/quickstart.md) explains how GitHub chooses the text, what the forms ask and how to change a file safely. It is written from the files here, so it is not edited by hand.
+
 Licences are not shared this way: each repository holds its own. GitHub's documentation lists [every file that is](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file).
 
 Everything here is public.

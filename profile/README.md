@@ -4,7 +4,7 @@ We build software, and share here the parts that may be useful to others.
 
 | Repository | What it is |
 | --- | --- |
-| [agent-infrastructure-operations](https://github.com/AlgoDevelopment/agent-infrastructure-operations) | Small, generic helpers for repositories that several people and agents work on together |
+| [agent-infrastructure-operations](https://github.com/AlgoDevelopment/agent-infrastructure-operations) | The shared actions that our repositories use for releases, branch clean-up, reviews and merges |
 
 Some repositories here are forks of other projects. Please send issues and changes for those to the original project.
 
