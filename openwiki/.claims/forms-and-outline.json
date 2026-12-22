@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:7f2948a94c2277a35a93d3ee3eb5cf332e487626373ca386eadecb8844bb23b0",
+  "claims": [
+    {
+      "id": "claim_7464a5fa624b488799ad2fdeb2093380",
+      "statement": "The bug report requires what happened, the steps to reproduce and the version or commit, and leaves the environment and the log optional.",
+      "evidence": [
+        {
+          "resource": "repo://.github/ISSUE_TEMPLATE/bug_report.yml#L10-L44",
+          "version": "repo-lines-v1:sha256:7aa1e72e15973931d74d37ba8371e78ed1dc4d30e425e56cae0df617f37ace8f:eyJzZWxlY3RlZExpbmVDb3VudCI6MzUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyYjc2Zjg0OGIzMGFmOGM0YTQwMTczNzViOGQ4OTZmOGIyNTZiYmJjNjgwYmM4YTU0Y2Q3MWM1YjkxMzJkYTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI4ODNhM2E4ZWYyNzcwODBmMjQzNDJmMmQyMWQ0OGQ2Y2I3OGVlZjBiOGVmNTc0MGFmMjAxMjU0NzhkNTYxNmQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgyYjZiMTM3ZjdhODcxZDlhNWRiOGMzNjZhNDAwNTYzZjI5ZDZlMmUyYjA5OTc4Nzc5ZmNkNmIzM2Q3Y2I5MDEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8fac5c318d074e5ba3929ab2e0ff5419",
+      "statement": "The form for a change requires what is needed and what is suggested, and leaves the alternatives optional.",
+      "evidence": [
+        {
+          "resource": "repo://.github/ISSUE_TEMPLATE/change_request.yml#L5-L23",
+          "version": "repo-lines-v1:sha256:2b53d81b5a068b356de581281cd1b960b9f38091e6dc34c7358d5a077753f27f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImUyYjc2Zjg0OGIzMGFmOGM0YTQwMTczNzViOGQ4OTZmOGIyNTZiYmJjNjgwYmM4YTU0Y2Q3MWM1YjkxMzJkYTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZkMzY4NWFmZDc0MzIxNWFlMjI0MTdjZGEyNTMyNmZkOTI0NWYzYmI5ODYwMGU3NzZlOTQ0YzA1NmZiZmEwZjEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZhOWE5ZTY5NDBhNDIzNjU4NWQzYzFmMWQ0N2U3MDFkYmJiMTBmZDMxNGNkMTk5ZjhlMzhlODJjYWVhOTdlYmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_3ca495ef7558490c962a00727f15fbc0",
+      "statement": "The bug report sets the label bug, and its first text sends security problems to the security policy.",
+      "evidence": [
+        {
+          "resource": "repo://.github/ISSUE_TEMPLATE/bug_report.yml#L1-L9",
+          "version": "repo-lines-v1:sha256:bf86a7e2d50383f78182d4f9aa81fff3f69145e6b2528d7dfa1b37c81c5e2744:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzFiZDIwMjQ0MWI3ODZhYTBlZjc2OGZiYzQ3NWNiN2M5ZWI3Yjk0NGMzMjM1ZmE2MDAyNWY0ZTQ2ZGVlMDdiOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjM4NTIwMzY2NDIwM2U4MmNkOTU4YTYwMDIyZWUzNzFmZTE5Yzg2ZDQ5YjhjMmViNjcxZjgyM2VkMTM5MzQ4YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDYyY2RkZTk4ODQ0ZjE2NzJlMTdkYmNjMzE0Y2ZlODNhMzY3ODA2NWJlNGU5ZWU2NDc3ZWE3N2U3YjU4ZWQ5YSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_9da17f2227ef4d1a941d203eaab34ee6",
+      "statement": "The form for a change sets the label enhancement.",
+      "evidence": [
+        {
+          "resource": "repo://.github/ISSUE_TEMPLATE/change_request.yml#L1-L3",
+          "version": "repo-lines-v1:sha256:44061a0a9259669aff948514257076f6648685ac17c0067786e716d7082b3eec:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODZhYzE0YzU4NTAwYzRmNGM0NTY4MWNhMjM4YzUzZGI1NGNkMTMyMDQ3Mzg0YjIyYmViYmU1YWM0N2Y2ZWNhYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWMwZjUyYzE2Nzk1NTdhZDQ3NWE2NzIwM2ZkZjZhNGU0ZTM1NDRhZGY1N2QxNGZhZTBmZTBkNzgwNjFhNmIyMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzQ3MTU1N2VkNzg5OWVlOTIwYzA5N2Q1Yjg3YmI3MmEzZmI0NmNiMDM3Mjc5NzQzMDVmYTg0NWE2ZDZhOGQ0YSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_1da067d63e7244a1b1ef9b39a21ba858",
+      "statement": "An empty issue is allowed beside the forms, and one link leads to the support page.",
+      "evidence": [
+        {
+          "resource": "repo://.github/ISSUE_TEMPLATE/config.yml#L1-L5",
+          "version": "repo-lines-v1:sha256:8cb5c24d686c69f17178753c444da780db4c38cab43d9b8eb73d0b550918f7ec:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTMwNjRlN2JlYTY1OGUwMWU3MThiNDE0ZmJiN2IzYjI0NGYzNjQxMWZlMjVlZTIwNTVjMTUxZjdiNTM0NTQ3YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWU2N2YyY2FjYTY4M2FhNTRjMjk2MGFlMzA4MjE4MWQ4YTAwMzJmMDkxNWE2OGQyMjIxMzY2YjZjM2QxZTE3NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_42216f9a0496457598c97667341c6308",
+      "statement": "Where the button for a private report is missing, the security policy asks for an issue without any detail.",
+      "evidence": [
+        {
+          "resource": "repo://SECURITY.md#L7-L8",
+          "version": "repo-lines-v1:sha256:141cd67afe4d2171099dea3b40aabb575434daf97e9500f645a471728d207033:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmMzNmY0ZGMzMWQ5NDhhNGZlOTcxYzVkOWU5OTFmZmFmNmIyMTE0NThhYzhmY2MxMzJmOGQ0ZmM1MTRmNWVlNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODhiZWQ4OWMzZDk1OTQwOTRhMGE2N2NlZjAyNDQ3NWU2Y2QzMmU0M2YyMDc1ZGU3YjVhNjUxMTdmZjU0MjRlMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWQyNTBiOWIwMTIyMGU1Yjg3M2Y3NmY0NjdkNGEwYzNlNGE2MTcxNjRjODQxMDA3ZWM2ZWQ4YjliNjAzMjQxYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjVkMTg2MWU5NmE0YmRiMTc3YWYxNTczMDNmMjU0MmY2YjA5N2YyOTQxNjA3ZWI5MDk5MGRkYmU5YWI2YzQ4NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_8d80fe8612a54d7caf9c06b67f329395",
+      "statement": "The pull request outline has three headings, for the change and its reason, the check, and the related issue.",
+      "evidence": [
+        {
+          "resource": "repo://.github/pull_request_template.md#L1-L7",
+          "version": "repo-lines-v1:sha256:abfbe6789915dae51592d33d4c6e6c1f39a8ae6d12e19ae5cf0996d0fb56baf8:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTI3MWRlNjBjZDVjZjk2YjhlMWYyZDE1ZWJjODQ3ZDI1MWE0NDUwZGU1NzhmZmZkYzAwNWU2NGRmYjkxMzRhYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWRkY2UzM2VmYzMxYjcwMzk4MmZiYzNiNDM4NjBiYWRjNWI5NzlkYmRmYWM5OWI1YmVjNjkzMjkzYjE0ZWMwZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_cbe5845f308b4be294efe51a3d539a39",
+      "statement": "The contributing guide asks a pull request to say what changes and why, and how it was checked.",
+      "evidence": [
+        {
+          "resource": "repo://CONTRIBUTING.md#L17-L17",
+          "version": "repo-lines-v1:sha256:922b1da86402ebc8ba57f3eeb4dce3f9ac091334db11f11804d5f7efd584f6b6:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTIyYjFkYTg2NDAyZWJjOGJhNTdmM2VlYjRkY2UzZjlhYzA5MTMzNGRiMTFmMTE4MDRkNWY3ZWZkNTg0ZjZiNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTIyYjFkYTg2NDAyZWJjOGJhNTdmM2VlYjRkY2UzZjlhYzA5MTMzNGRiMTFmMTE4MDRkNWY3ZWZkNTg0ZjZiNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmQ0MzFlOTZlM2RkNWU5YTYxZGI5MGQyNDA0Mjc1ZWFjYTI2NTI4ZmU3NmMwOTEyNzAxYTZiZmI1M2VmYjExZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzA1YTZiMWY4NzQ2NzNjM2EyMmE4M2JhMTIxNDI3OTllNjNiMWUxOTE0OTI2NjJiNmUzM2FiYWUzYTI1YWU3MiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_51313fc96e7a4e7cba30883082a3ad88",
+      "statement": "The support page asks people to put a question in an issue.",
+      "evidence": [
+        {
+          "resource": "repo://SUPPORT.md#L4-L4",
+          "version": "repo-lines-v1:sha256:9d25bf82878d232b0bcf4868c5cb3f367d1e187a47cb42c730bca2e44a0d7475:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWQyNWJmODI4NzhkMjMyYjBiY2Y0ODY4YzVjYjNmMzY3ZDFlMTg3YTQ3Y2I0MmM3MzBiY2EyZTQ0YTBkNzQ3NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWQyNWJmODI4NzhkMjMyYjBiY2Y0ODY4YzVjYjNmMzY3ZDFlMTg3YTQ3Y2I0MmM3MzBiY2EyZTQ0YTBkNzQ3NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODg5MDZkM2I5MTU1MjA4NzZkNmE2MmJjZTJjNGJlNzY5ZDAwMDQwY2ZhNjdmZjUxNjRmZTgzNjdjYjBiNjgxNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGJiMTAwZTgxNGFhZWNjODJlNjBmMTJmMDU4MmIyNmM3ODdjYTRiNGJhMjhmMTYyZGZkNWU1NmFhODkzZTE0MiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-22T12:31:18.691Z"
+  }
+}
