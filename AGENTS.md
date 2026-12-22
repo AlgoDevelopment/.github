@@ -2,7 +2,7 @@
 
 - Everything here is public, and so are pull requests, reviews, comments and the logs of workflows. Nothing private goes into any of them. Before each push and each post, make the [three checks](https://github.com/Level5Factory/common-agent-infrastructure-operations/blob/main/docs/going-public.md).
 - Most texts here appear in other repositories too, so read [`README.md`](README.md) before you change one.
-- Work on a branch, rebase it on `main`, and open a pull request. If the checks pass and the review approves it, it merges by itself, with the [shared workflows](https://github.com/AlgoDevelopment/agent-infrastructure-operations#checks-review-and-merge). Never push to `main`.
+- Work on a branch, rebase it on `main`, and open a pull request. If the checks pass and the review approves it, it merges by itself, with the [shared workflows](https://github.com/AlgoDevelopment/agent-infrastructure-operations#checks-review-and-merge). A pull request from a fork gets the checks only, and a maintainer looks at it. Never push to `main`.
 
 <!-- OPENWIKI:START -->
 
