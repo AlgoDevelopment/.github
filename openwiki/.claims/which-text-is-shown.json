@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:ce4f08db2f1aa114bac0f80c9b06ea5ed3dfb6c0126190cdd2ccf17da97fe158",
+  "claims": [
+    {
+      "id": "claim_ddd8d5327623459e890b82ecddc75514",
+      "statement": "GitHub shows a file from here in a repository of the organisation that has no file of that kind of its own, and otherwise the repository's own copy is used.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L5-L5",
+          "version": "repo-lines-v1:sha256:f90d4b33bb742faf939dee34dcf7d4bf8dcc73c4ec04c3bdef6387343194e21d:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjkwZDRiMzNiYjc0MmZhZjkzOWRlZTM0ZGNmN2Q0YmY4ZGNjNzNjNGVjMDRjM2JkZWY2Mzg3MzQzMTk0ZTIxZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjkwZDRiMzNiYjc0MmZhZjkzOWRlZTM0ZGNmN2Q0YmY4ZGNjNzNjNGVjMDRjM2JkZWY2Mzg3MzQzMTk0ZTIxZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDM5OTZhMTkxYjVlOWI1NGIxMjU3ZDg0ZTA4M2VlY2FkNGJhZThiOGJhMGRhZDFjZGZhM2JhYWE2MDFhYzU1OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjc1NjAyNGRjMWZiOGRmMDhhY2UwMWEwMjIwOWNjYTZiZmRhOTBiZWFlOTdlZTBlZWViYTBmNDZiODJhNzkxMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_98b0a11ac2b7461b84908d9428964f4c",
+      "statement": "Issue forms are replaced as a set, so a repository with any issue form of its own shows none of the forms from here.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L20-L20",
+          "version": "repo-lines-v1:sha256:628e59ca4eb0f449412730e6a475ff87ef4e7bf6337d773c6ba420787317028e:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjI4ZTU5Y2E0ZWIwZjQ0OTQxMjczMGU2YTQ3NWZmODdlZjRlN2JmNjMzN2Q3NzNjNmJhNDIwNzg3MzE3MDI4ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjI4ZTU5Y2E0ZWIwZjQ0OTQxMjczMGU2YTQ3NWZmODdlZjRlN2JmNjMzN2Q3NzNjNmJhNDIwNzg3MzE3MDI4ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTZlYzIzYWQ2ZmU5M2NlNmI2NDE5N2U4NjliMTAyMjY0NzhiNzVmZjA5NzMwNzhmNjVjNDc1NzhhZDRiMDBmOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTY5ZGNkNDI2OGI2NWE2MTlkZDZmMTJmZjc1MjYwZWFlMjQ0ZjkzMDA0MjhkNGE1OWQxODljOTM0NDViNzg5NyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_0c07708850024c92bced62bf981de963",
+      "statement": "The contributing guide sends a change to a fork to the original project.",
+      "evidence": [
+        {
+          "resource": "repo://CONTRIBUTING.md#L10-L10",
+          "version": "repo-lines-v1:sha256:f8b37051b440c6fec71dbe714e5dcbb36b43485f0e1a9b57e4bb4c53e7c9095b:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjhiMzcwNTFiNDQwYzZmZWM3MWRiZTcxNGU1ZGNiYjM2YjQzNDg1ZjBlMWE5YjU3ZTRiYjRjNTNlN2M5MDk1YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjhiMzcwNTFiNDQwYzZmZWM3MWRiZTcxNGU1ZGNiYjM2YjQzNDg1ZjBlMWE5YjU3ZTRiYjRjNTNlN2M5MDk1YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTc1YjNhNGI1YTVmMWE1MmQwNGEzMzU3Y2RhOWE0Yjc1OWIyZjE4ZjUwNDFmZjRmZTZmOTk4NWZjMTQ5ODQ5MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzI4NTAwMjVmZDQyZGI1ZjMwMGE4YjM2N2UwOWUyZDczZjhiN2Q4YjQxMTZmNGI0Y2NiMjg3Y2ZlMDM2NWM5NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5db40a0303214fa3922c9c959ed57718",
+      "statement": "The support page sends a question about a fork to the original project.",
+      "evidence": [
+        {
+          "resource": "repo://SUPPORT.md#L7-L7",
+          "version": "repo-lines-v1:sha256:8f574c259248afd4d98ba886102f75dcc3fa8cc85231a884c22bce3ed9e5f0e6:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGY1NzRjMjU5MjQ4YWZkNGQ5OGJhODg2MTAyZjc1ZGNjM2ZhOGNjODUyMzFhODg0YzIyYmNlM2VkOWU1ZjBlNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGY1NzRjMjU5MjQ4YWZkNGQ5OGJhODg2MTAyZjc1ZGNjM2ZhOGNjODUyMzFhODg0YzIyYmNlM2VkOWU1ZjBlNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTQ0OTA2ZDE2NzkwYmEyMmZlODg4NjYyZTUxNzcxYWU0ODE4N2ExZjc5MGYzMWE2M2RkMWVjYTZhODNlNGY2YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjk4ZjhmNDdmZWY1YmUwMjRkZGNhZmQ5NGE2MTI2NDgxNjUwMzU2Nzc1NDgzOTEwZWQ1OTAzNWEyNTJlNjNkMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_3483ca712f5548d9b53285a3f5024abe",
+      "statement": "The security policy sends a problem that the original project of a fork has too to that project.",
+      "evidence": [
+        {
+          "resource": "repo://SECURITY.md#L10-L10",
+          "version": "repo-lines-v1:sha256:8d27b0f8a51522e5dd01736d05fe51d6e5b6452698a70bd4051853d184af583e:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGQyN2IwZjhhNTE1MjJlNWRkMDE3MzZkMDVmZTUxZDZlNWI2NDUyNjk4YTcwYmQ0MDUxODUzZDE4NGFmNTgzZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGQyN2IwZjhhNTE1MjJlNWRkMDE3MzZkMDVmZTUxZDZlNWI2NDUyNjk4YTcwYmQ0MDUxODUzZDE4NGFmNTgzZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTI5YTE5ZTdiNjE3Zjc3NTgyN2E2NjNhMmFlZWViNGI0ZTQzZGFiNGZjMmZlZTg5NzE3MmEwYTkyN2JmYzBlOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjU4MTEyYWMwY2JjMjBmNmQyN2M3MTBjMmQ5ZjUxOTMzMmRmODgyM2ZjNDMwNWEyY2E3M2M3MzZjOTljZjY4MCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_88d73f3a8080417bbc7f446106809ecf",
+      "statement": "The set of issue forms holds a file config.yml beside the two forms, which sets up the page that offers them.",
+      "evidence": [
+        {
+          "resource": "repo://.github/ISSUE_TEMPLATE/bug_report.yml#L1-L2",
+          "version": "repo-lines-v1:sha256:a60719e12e2e8908f57d5fcc79651a664d91ee5aea2d74c23f6e87260735a81d:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzFiZDIwMjQ0MWI3ODZhYTBlZjc2OGZiYzQ3NWNiN2M5ZWI3Yjk0NGMzMjM1ZmE2MDAyNWY0ZTQ2ZGVlMDdiOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2RlY2JhNTMyZjQyMTEzZmZlYmY4ZTRhY2Y5NWJmZGYxZWQ1YjYxN2MyMjRhMTEzNGI4MDdiNTNiNmMwMGQ5NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDNjZmI5YWFjNWQyNzFmZDdhNmE1NDNiZDA2MTAxMGRjYmFkMjhkNTdjMGVjNDRhNThlNjAxY2U4YmNiNThlMCJ9"
+        },
+        {
+          "resource": "repo://.github/ISSUE_TEMPLATE/change_request.yml#L1-L2",
+          "version": "repo-lines-v1:sha256:2769e8dffd3e82444b4452d6edcb361baba2abb4d750d143c64b0aaefb7298e5:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODZhYzE0YzU4NTAwYzRmNGM0NTY4MWNhMjM4YzUzZGI1NGNkMTMyMDQ3Mzg0YjIyYmViYmU1YWM0N2Y2ZWNhYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTU0MmEzYjk0NWQyNDcyNTRmYzdmZWM4YjM5OThjNDYyMTY3Mjg2ZDY5NjQ3NjJmNWFiMGM5NzRlZmE3YmI4ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmI5MGNiN2EzOTNkZjZkMjU1ZmJmNDBjNzU0YTEzZTE5MjRiOTk4NGMzNTliZjA2MjQ5YmU4NjFlZWM0ZWZlNCJ9"
+        },
+        {
+          "resource": "repo://.github/ISSUE_TEMPLATE/config.yml#L1-L5",
+          "version": "repo-lines-v1:sha256:8cb5c24d686c69f17178753c444da780db4c38cab43d9b8eb73d0b550918f7ec:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTMwNjRlN2JlYTY1OGUwMWU3MThiNDE0ZmJiN2IzYjI0NGYzNjQxMWZlMjVlZTIwNTVjMTUxZjdiNTM0NTQ3YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWU2N2YyY2FjYTY4M2FhNTRjMjk2MGFlMzA4MjE4MWQ4YTAwMzJmMDkxNWE2OGQyMjIxMzY2YjZjM2QxZTE3NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-22T12:31:18.691Z"
+  }
+}

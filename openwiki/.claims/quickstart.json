@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:f6c6a7fad6e6a60c1614c1693045741f09b1a20a26878e2c34c03dace45a5d42",
+  "claims": [
+    {
+      "id": "claim_4e3bba36421e4699939dadf3d7b0b283",
+      "statement": "The public profile page of the organisation is the file profile/README.md of this repository.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L9-L9",
+          "version": "repo-lines-v1:sha256:f6680f963297117cd61785087dfae0f7108210a0b08329936d3dacf7102f0473:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjY2ODBmOTYzMjk3MTE3Y2Q2MTc4NTA4N2RmYWUwZjcxMDgyMTBhMGIwODMyOTkzNmQzZGFjZjcxMDJmMDQ3MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjY2ODBmOTYzMjk3MTE3Y2Q2MTc4NTA4N2RmYWUwZjcxMDgyMTBhMGIwODMyOTkzNmQzZGFjZjcxMDJmMDQ3MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjc1NjAyNGRjMWZiOGRmMDhhY2UwMWEwMjIwOWNjYTZiZmRhOTBiZWFlOTdlZTBlZWViYTBmNDZiODJhNzkxMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWZkOTFkMTUzODFjZjQ0N2QxYmZiYTA2YjhlZWIwOGNkNTcwNzk1YTZiMmYyNjAyOThlOTBlMmZmODMzMzE4ZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_7897387c0f2c4aa4b605231f201ccc5f",
+      "statement": "The contributing guide here applies to every repository of the organisation that has no contributing guide of its own.",
+      "evidence": [
+        {
+          "resource": "repo://CONTRIBUTING.md#L1-L3",
+          "version": "repo-lines-v1:sha256:b363c5b7004a4c747a77a7f6efcc0b27f8c639d07d44ae261e99368544295582:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOThiMmE3NWNlMGYzZjdkNTQwYmRhZjBkZTZiMzcwNDNjNzQxYjllNmNlNTQ3NGI1YjRhYjVlNzg3NjE0MzA5YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjZmZTc0ODg3ZTQzZjBiN2Q3OTI3MDY2OGQ5NmVkMDhhYjUxZDdhNmE2M2Q3YmI3NGFjMjZhOGM5ODQ5YjU5YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmRjNDVlNGM3NzUwYmE4MTU3OGEzNTExMjEzMzI2YTA5OTc2ZjM5MmJhYmJlNDZlMDJmNjdkMTZhY2JjMDkzYiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_24f76252f6db4335a730cae8e5666295",
+      "statement": "Licences are not shared as defaults, and each repository holds its own.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L22-L22",
+          "version": "repo-lines-v1:sha256:e33c793ecfb8c6c911198d836ce0bf251620245d89915e81010a3c87fb73ec72:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTMzYzc5M2VjZmI4YzZjOTExMTk4ZDgzNmNlMGJmMjUxNjIwMjQ1ZDg5OTE1ZTgxMDEwYTNjODdmYjczZWM3MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTMzYzc5M2VjZmI4YzZjOTExMTk4ZDgzNmNlMGJmMjUxNjIwMjQ1ZDg5OTE1ZTgxMDEwYTNjODdmYjczZWM3MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODQ0NWJmNGIxYzM4MmYwZmY3ZWI4YmNmMzNlZjcwZWY5ZGMzZWFmNmY1MjFmMGIyNTIzZTE5NDliNmYxMzU3ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDQ3NWQyYjVlYWVhZjljYmJhODVkZWFiYTMxZDA5NTAyNzhhYzE0YWExNDY1OWEyZmRlMGM3MzA5ZGJiNzljOSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-22T12:31:18.691Z"
+  }
+}
