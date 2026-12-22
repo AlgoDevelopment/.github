@@ -23,6 +23,8 @@ Two things to know before changing a file:
 
 Licences are not shared this way: each repository holds its own. GitHub's documentation lists [every file that is](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file).
 
+The workflows in `.github/workflows/` are for this repository alone. They check a change, have Claude review it, and merge it, as [the shared workflows](https://github.com/AlgoDevelopment/agent-infrastructure-operations#checks-review-and-merge) say.
+
 Everything here is public.
 
 ## Licence
