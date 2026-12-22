@@ -4,6 +4,23 @@ The AlgoDevelopment profile page, and the default community files for the organi
 
 GitHub shows a file from here in any repository of the organisation that has no file of that kind of its own. A repository that needs something different adds its own copy, and that copy is used instead.
 
+| File | What it is for |
+| --- | --- |
+| [`profile/README.md`](profile/README.md) | the organisation's public profile page |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | how to propose a change |
+| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | how people treat each other here |
+| [`SECURITY.md`](SECURITY.md) | how to report a vulnerability in private |
+| [`SUPPORT.md`](SUPPORT.md) | where to ask a question |
+| [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE) | the forms offered for a new issue |
+| [`.github/pull_request_template.md`](.github/pull_request_template.md) | the outline of a new pull request |
+
+Two things to know before changing a file:
+
+- **Links are written in full.** The same text appears in other repositories, where a relative link would lead nowhere.
+- **Issue forms are replaced as a set.** A repository with any issue form of its own shows none of the forms from here.
+
+Licences are not shared this way: each repository holds its own. GitHub's documentation lists [every file that is](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file).
+
 Everything here is public.
 
 ## Licence

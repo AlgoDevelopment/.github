@@ -1,0 +1,23 @@
+name: Suggest a change
+description: A new feature, or an improvement to something that is there
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What you need
+      description: What are you trying to do, and what stands in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you suggest
+      description: What should change? How would you know that it works?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What else you considered
+      description: Other ways to do it, or how you manage without it now.
