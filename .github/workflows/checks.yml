@@ -1,0 +1,17 @@
+name: checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency: # a new push to a pull request ends the checks of the push before it
+  group: checks-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    uses: AlgoDevelopment/agent-infrastructure-operations/.github/workflows/shared-checks.yml@main
