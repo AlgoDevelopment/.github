@@ -11,7 +11,7 @@ links:
     to: change-a-default
 verified:
   - by: openwiki/0.11.0
-    at: 2026-12-22T12:31:18.691Z
+    at: 2026-12-23T01:55:05.803Z
 sources:
   - id: openwiki-source-7ddd532074a33ef91da2f06e
     resource: repo://.github/ISSUE_TEMPLATE/bug_report.yml
@@ -53,6 +53,8 @@ Most of these files may stand in one of three places. GitHub looks in this order
 **The profile is not a default.** `profile/README.md` appears on the organisation's page only. No repository shows it.
 
 **A licence is never a default.** GitHub does not take a licence from here, because the licence has to travel with the code. The licence files in this repository cover this repository.
+
+**A workflow is never a default.** The files in `.github/workflows/` check, review and merge changes to this repository, and check its main branch once a day. `.github/land.toml` goes with them. No other repository gets them from here. [Change a default safely](change-a-default.md#from-the-pull-request-to-the-merge) says what they do.
 
 **A fork shows the defaults too,** where it has no file of its own. So the contributing guide and the support page send people from a fork to the original project. The security policy does the same if the original project has the same problem.
 

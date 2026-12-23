@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:f6c6a7fad6e6a60c1614c1693045741f09b1a20a26878e2c34c03dace45a5d42",
+  "pageVersion": "sha256:329126cfb36a2cd1923fcd2145d125e30df550f52e7375d7369b5da903bad427",
   "claims": [
     {
       "id": "claim_4e3bba36421e4699939dadf3d7b0b283",
@@ -27,14 +27,54 @@
       "statement": "Licences are not shared as defaults, and each repository holds its own.",
       "evidence": [
         {
-          "resource": "repo://README.md#L22-L22",
-          "version": "repo-lines-v1:sha256:e33c793ecfb8c6c911198d836ce0bf251620245d89915e81010a3c87fb73ec72:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTMzYzc5M2VjZmI4YzZjOTExMTk4ZDgzNmNlMGJmMjUxNjIwMjQ1ZDg5OTE1ZTgxMDEwYTNjODdmYjczZWM3MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTMzYzc5M2VjZmI4YzZjOTExMTk4ZDgzNmNlMGJmMjUxNjIwMjQ1ZDg5OTE1ZTgxMDEwYTNjODdmYjczZWM3MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODQ0NWJmNGIxYzM4MmYwZmY3ZWI4YmNmMzNlZjcwZWY5ZGMzZWFmNmY1MjFmMGIyNTIzZTE5NDliNmYxMzU3ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDQ3NWQyYjVlYWVhZjljYmJhODVkZWFiYTMxZDA5NTAyNzhhYzE0YWExNDY1OWEyZmRlMGM3MzA5ZGJiNzljOSJ9"
+          "resource": "repo://README.md#L24-L24",
+          "version": "repo-lines-v1:sha256:e33c793ecfb8c6c911198d836ce0bf251620245d89915e81010a3c87fb73ec72:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTMzYzc5M2VjZmI4YzZjOTExMTk4ZDgzNmNlMGJmMjUxNjIwMjQ1ZDg5OTE1ZTgxMDEwYTNjODdmYjczZWM3MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTMzYzc5M2VjZmI4YzZjOTExMTk4ZDgzNmNlMGJmMjUxNjIwMjQ1ZDg5OTE1ZTgxMDEwYTNjODdmYjczZWM3MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGUwYTBjNGE5YjQ4YjRlMWNiZmI4YzY5MTRkYjcyZWFiYzMzZDY1MDcwZTA5ODEwNGExYmU2MDQ0ZDdhOTBmYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWUxZjUxNjg2MDM1MmI2YzJmMTE1M2QxNmNmOGJmMDEwNThhYzI3MTMwYzM4NzlmMzAzOGEyYTU4MjEwZjcwNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d969d0af9f1f4c8c83eae1e4adc8d4bd",
+      "statement": "The workflows in .github/workflows/ are for this repository alone. They check a change, have Claude review it, and merge it.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L26-L26",
+          "version": "repo-lines-v1:sha256:1606631fee80a31513b710d11dfc9cea8ed1e0b73b45d14337d41ad03bfd1111:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTYwNjYzMWZlZTgwYTMxNTEzYjcxMGQxMWRmYzljZWE4ZWQxZTBiNzNiNDVkMTQzMzdkNDFhZDAzYmZkMTExMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTYwNjYzMWZlZTgwYTMxNTEzYjcxMGQxMWRmYzljZWE4ZWQxZTBiNzNiNDVkMTQzMzdkNDFhZDAzYmZkMTExMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTY5ZGNkNDI2OGI2NWE2MTlkZDZmMTJmZjc1MjYwZWFlMjQ0ZjkzMDA0MjhkNGE1OWQxODljOTM0NDViNzg5NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDQ3NWQyYjVlYWVhZjljYmJhODVkZWFiYTMxZDA5NTAyNzhhYzE0YWExNDY1OWEyZmRlMGM3MzA5ZGJiNzljOSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_0818ba2b9ee440769ba211858b083184",
+      "statement": "A pull request in this repository merges by itself if the checks pass and the review approves it.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L5-L5",
+          "version": "repo-lines-v1:sha256:808197a7af7113b9cdcbc37b1cfd69cb958082f4c49f9e6b497a2b172d757432:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODA4MTk3YTdhZjcxMTNiOWNkY2JjMzdiMWNmZDY5Y2I5NTgwODJmNGM0OWY5ZTZiNDk3YTJiMTcyZDc1NzQzMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODA4MTk3YTdhZjcxMTNiOWNkY2JjMzdiMWNmZDY5Y2I5NTgwODJmNGM0OWY5ZTZiNDk3YTJiMTcyZDc1NzQzMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWJhYTc5MTI2YWY3NTkxMmRkYzIzY2QxMjVhZTVhNjBlMzg3MjMzN2VmNWZlOWQ2ZTlmNmUwYzUzZGJjZWZjYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWIxYmM1YmM0YTIzN2Y1NzhlNmFmNGE0MTVkMDY0N2Y5OTEwYjAzYjM2NGUxZTI3YzFmMWRiYWE3NDNkMDNiYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_797102f991b247bb9fe21d3847dd1548",
+      "statement": "The file .github/land.toml holds the settings for a session that reviews and merges here when the workflow could not.",
+      "evidence": [
+        {
+          "resource": "repo://.github/land.toml#L1-L10",
+          "version": "repo-lines-v1:sha256:93b96eaed582dc2ddd337530d68a7f5d82a34fa558c7ed50ef9672f91e1609ce:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiNzZkOTVmNjAwZGFkYzQzNTBiYWE3ZDEyNDg1OGI4MDA4N2ZhMzVmNjJmMDU0Nzc3MDI2NTkwMmUzNjdmNmUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIzYTA0NmRhZjVlOTQxNGUzYjZjM2EwYzZmMGIxZDk5YWU3MzA4NWY2NzhmNzJhMzRjNWVhMGIzYzZlYmZlN2IiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_01b80ad139fd4a2ca3d75666215a819b",
+      "statement": "The workflow daily.yml checks the main branch of this repository once a day.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/daily.yml#L3-L15",
+          "version": "repo-lines-v1:sha256:ed9e6c0b3ca0631021878522f6239f049d4f51acca10b49f78e7e1660a0d8626:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhhYjUzNTJlZjE3MWEwMDFkY2ZhYjM0NjY4MDM3NmIyZGM2M2RhY2NhN2NkOTc5MmFhZDgxNTZiMzRlNGM5MjgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUxNDU0ZjUzMWMzZmRiYTNmZDdiOTBjYzVlN2E3MjQ3OGMyZDg0NWE1NTM3YjliMDNhZDRkODllMGY3OTRhOTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoyLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQzMDlhNTcxNzk1Y2MwZDgzODRhMWY4MzAwYWRkNWI2YTg0ZjRjZWE3NDk0ZGI1YzIzYjZiYzFhZjc4Njc2OTciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
         }
       ]
     }
   ],
   "verification": {
     "by": "openwiki/0.11.0",
-    "at": "2026-12-22T12:31:18.691Z"
+    "at": "2026-12-23T01:55:05.803Z"
   }
 }
